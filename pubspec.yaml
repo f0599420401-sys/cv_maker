@@ -1,0 +1,15 @@
+name: cv_maker
+description: CV Maker App
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  pdf: ^3.11.0
+  printing: ^5.13.0
+
+flutter:
+  uses-material-design: true
